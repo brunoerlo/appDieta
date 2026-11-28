@@ -52,3 +52,5 @@ TEST_READY.md
 # generated native folders
 /ios
 /android
+
+codex-plugins/
